@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>click me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Meri life ko suno gy?</h1>
+        <div class="btn-div">
+            <div class="yes btn">  <a href="yes.html">Yes</a> </div>
+            <div class="no btn"> <a href="no.html">no</a> </div>
+        </div>
+    </div>
+</body>
+<script>
+let noBtn = document.querySelector(".no");
+let yesBtn = document.querySelector(".yes");
+let text = document.querySelector("h1");
+const yourName = prompt("Enter Your Name");
+text.innerHTML = ""+yourName+", meri life suno gy??";
+noBtn.addEventListener("mouseover", event,{
+
+})
+</script>
+</html>

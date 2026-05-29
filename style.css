@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: url(dua.jpg);
+}
+h1{
+    font-size: 26px;
+    width: 100%;
+    text-align: center;
+}
+.container{
+    height: 650px;
+    width: 400px;
+    background-position: center;
+    background-image: url(salaar.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 3px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    color: white;
+    grid-gap: 30%;
+}
+.btn-div{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.btn-div .btn{
+    height: 50%;
+    width: 130px;
+    background-color: white;
+    text-transform: uppercase;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 1000;
+    border-radius: 6px;
+    box-shadow: 0 0 20px white;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.yestype{
+   height: 750px;
+    width: 500px;
+    background-position: center;
+    background-image: url(salaar.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 3px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    color: white;
+    grid-gap: 30%;
+}
+.notype{
+    height: 750px;
+    width: 500px;
+    background-position: center;
+    background-image: url(da.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 3px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    color: white;
+    grid-gap: 30%;
+  
+}
+.life{
+      font-size: 26px;
+      text-align: center;
+      margin-top: 25px;
+}
+.para{
+     text-align: center;
+     align-items: first baseline;
+     justify-content: center;
+     display: flex;
+     color: white;
+
+
+}
